@@ -1,0 +1,15 @@
+REPORTE COLABORATIVO DE PRODUCCION RURAL
+========================================
+Total de leche registrado: 84635.84 litros
+Total de maiz registrado: 276469.90 kilos
+
+Resumen por finca:
+          finca  litros_leche  kilos_maiz  cantidad_registros
+0   Buena Vista      11763.69    34103.20                 210
+1    El Guadual      11406.36    35295.76                 210
+2   El Progreso       9962.09    33548.73                 210
+3  La Esperanza       8936.48    34062.84                 210
+4     La Rivera      10809.11    33837.02                 210
+5  Los Naranjos      10008.74    35178.74                 210
+6    Monteverde      11408.31    35034.70                 210
+7    San Miguel      10341.06    35408.91                 210
